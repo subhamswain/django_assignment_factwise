@@ -1,0 +1,10 @@
+[
+  {
+    "id": "b1",
+    "name": "Sprint Board",
+    "description": "Sprint 1 tasks",
+    "team_id": "t1",
+    "status": "OPEN",
+    "creation_time": "2026-04-10T12:00:00"
+  }
+]

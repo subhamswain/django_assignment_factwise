@@ -1,0 +1,14 @@
+[
+  {
+    "id": "u1",
+    "name": "john",
+    "display_name": "John Doe",
+    "creation_time": "2026-04-10T10:00:00"
+  },
+  {
+    "id": "u2",
+    "name": "alice",
+    "display_name": "Alice",
+    "creation_time": "2026-04-10T10:05:00"
+  }
+]

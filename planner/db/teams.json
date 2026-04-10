@@ -1,0 +1,10 @@
+[
+  {
+    "id": "t1",
+    "name": "backend_team",
+    "description": "Handles backend services",
+    "admin": "u1",
+    "users": ["u1", "u2"],
+    "creation_time": "2026-04-10T11:00:00"
+  }
+]

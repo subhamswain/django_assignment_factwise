@@ -1,0 +1,20 @@
+[
+  {
+    "id": "task1",
+    "title": "Setup project",
+    "description": "Initialize Django project",
+    "user_id": "u1",
+    "board_id": "b1",
+    "status": "OPEN",
+    "creation_time": "2026-04-10T12:30:00"
+  },
+  {
+    "id": "task2",
+    "title": "Create APIs",
+    "description": "Develop user and team APIs",
+    "user_id": "u2",
+    "board_id": "b1",
+    "status": "IN_PROGRESS",
+    "creation_time": "2026-04-10T13:00:00"
+  }
+]
